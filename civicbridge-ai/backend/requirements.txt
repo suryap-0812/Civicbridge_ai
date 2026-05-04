@@ -1,0 +1,39 @@
+# Core API
+fastapi>=0.110.0
+uvicorn>=0.27.0
+python-dotenv>=1.0.0
+google-genai>=0.2.0
+
+# Database
+motor>=3.3.0
+
+# Data validation
+pydantic>=2.0.0
+python-multipart
+
+# Image processing
+opencv-python>=4.9.0
+Pillow
+numpy
+
+# OCR
+pytesseract>=0.3.10
+
+# Layout detection (optional — graceful fallback if unavailable)
+layoutparser
+
+# Speech-to-Text
+openai-whisper
+
+# NLP
+spacy>=3.7.0
+
+# Text-to-Speech
+gtts>=2.5.0
+
+# Authentication
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# PDF Export
+reportlab>=4.0.0

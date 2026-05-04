@@ -1,0 +1,55 @@
+# Dependency directories
+node_modules/
+venvv/
+venv/
+.venv/
+env/
+bin/
+lib/
+share/
+
+# Build artifacts
+dist/
+build/
+web-build/
+.expo/
+*.exe
+*.dll
+*.so
+*.dylib
+bundle.js
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug and Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+debug_preprocessed.png
+debug_*.png
+debug_*.jpg
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and OS specific files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific analysis (Graphify)
+graphify-out/
